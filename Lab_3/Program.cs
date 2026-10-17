@@ -80,30 +80,30 @@
 
 //Лабораторная работа 3.2
 
-try
-{
-    int k = 0;
+//try
+//{
+//    int k = 0;
 
-    do
-    {
-        Console.Write("Введите k:");
-        k = int.Parse(Console.ReadLine());
-    }
-    while (k < 0);
-    double s = 1;
-    for (int n = 1; n <= k; n++)
-    {
-        long F = 1;
-        for (int i = 1; i <= 3*n; i++)
-        {
-            F *= i;
-        }
-        s *= (Math.Pow(-1, 2 * n) * (n * n - 9) * (n * n - 9)) / F;
-    }
-    Console.WriteLine($"s={s}");
+//    do
+//    {
+//        Console.Write("Введите k:");
+//        k = int.Parse(Console.ReadLine());
+//    }
+//    while (k < 0);
+//    double s = 1;
+//    for (int n = 1; n <= k; n++)
+//    {
+//        long F = 1;
+//        for (int i = 1; i <= 3*n; i++)
+//        {
+//            F *= i;
+//        }
+//        s *= (Math.Pow(-1, 2 * n) * (n * n - 9) * (n * n - 9)) / F;
+//    }
+//    Console.WriteLine($"s={s}");
 
-}
-catch (Exception ex)
-{
-    Console.WriteLine(ex.Message);
-}
+//}
+//catch (Exception ex)
+//{
+//    Console.WriteLine(ex.Message);
+//}
