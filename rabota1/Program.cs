@@ -447,41 +447,41 @@
 //}
 
 
-Random rnd = new Random();
-int n = rnd.Next(3, 10);
-int[,] mas = new int [n,n];
-for (int i = 0; i < mas.GetLength(0); i++)
-{
-    for (int j = 0; j < mas.GetLength(1); j++)
-    {
-        mas[i, j] = rnd.Next(-3, 4);
-        Console.WriteLine($"{mas[i, j]}");
-    }
-    Console.WriteLine();
-}
-double S  = 0;
-for (int i = 0; i < mas.GetLength(0); i++)
-{
-    for (int j = 0; j < mas.GetLength(1); j++)
-    {
-        if (i == j) S += mas[i, j];
-    }
-}
-Console.WriteLine($"{S / mas.GetLength(0);F2}");
-for (int i = 0; i < mas.GetLength(0); i++)
-{
-    for (int j = 0; j < mas.GetLength(1); j++)
-    {
-        if (mas[i, j]<0) mas[i,j] = Math.Abs(i,j);
-        Console.WriteLine($"{mas[i, j]}");
-    }
-}
-S =0;
-for (int i = 0; i < mas.GetLength(0); i++)
-{
-    for (int j = 0; j < mas.GetLength(1); j++)
-    {
-        if (i == j) S += mas[i, j];
-    }
-}
-Console.WriteLine($"{S/mas.GetLength(0):F2}");
+//Random rnd = new Random();
+//int n = rnd.Next(3, 10);
+//int[,] mas = new int [n,n];
+//for (int i = 0; i < mas.GetLength(0); i++)
+//{
+//    for (int j = 0; j < mas.GetLength(1); j++)
+//    {
+//        mas[i, j] = rnd.Next(-3, 4);
+//        Console.WriteLine($"{mas[i, j]}");
+//    }
+//    Console.WriteLine();
+//}
+//double S  = 0;
+//for (int i = 0; i < mas.GetLength(0); i++)
+//{
+//    for (int j = 0; j < mas.GetLength(1); j++)
+//    {
+//        if (i == j) S += mas[i, j];
+//    }
+//}
+//Console.WriteLine($"{S / mas.GetLength(0);F2}");
+//for (int i = 0; i < mas.GetLength(0); i++)
+//{
+//    for (int j = 0; j < mas.GetLength(1); j++)
+//    {
+//        if (mas[i, j]<0) mas[i,j] = Math.Abs(i,j);
+//        Console.WriteLine($"{mas[i, j]}");
+//    }
+//}
+//S =0;
+//for (int i = 0; i < mas.GetLength(0); i++)
+//{
+//    for (int j = 0; j < mas.GetLength(1); j++)
+//    {
+//        if (i == j) S += mas[i, j];
+//    }
+//}
+//Console.WriteLine($"{S/mas.GetLength(0):F2}");
