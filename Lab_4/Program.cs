@@ -30,49 +30,49 @@
 //Console.WriteLine();
 
 //лабораторная работа 4.2
-try
-{
-    Console.Write("Введите размер квадратной матрицы: ");
-    int n = int.Parse(Console.ReadLine());
-    int[,] mas1 = new int[n, n];
-    Random rnd = new Random();
-    for (int i = 0; i < n; i++)
-    {
-        for (int j = 0; j < n; j++)
-        {
-            mas1[i, j] = rnd.Next(0, 20);
-            Console.Write($"{mas1[i, j]} ");
-        }
-        Console.WriteLine();
-    }
-    int m = n * (n - 1) / 2;
-    int[] mas2 = new int[m];
-    int p = 0;
-    for (int i = 0; i < n; i++)
-    {
-        for (int j = 0; j < i; j++)
-        {
-            mas2[p] = mas1[i, j];
-            p++;
-        }
-        Console.WriteLine();
-    }
-    for(int i = 0; i<mas2.Length-1; i++)
-    {
-        for (int j = i+1; j < mas2.Length; j++)
-        {
-            if (mas2[i] > mas2[j])
-            {
-                int temp = mas2[i];
-                mas2[i] = mas2[j];
-                mas2[j] = temp;
-            }
-        }
-    }
-    foreach (int i in mas2) Console.Write($"{i}");
-    Console.WriteLine();
-}
-catch (Exception ex)
-{
-    Console.WriteLine(ex.Message);
-}
+//try
+//{
+//    Console.Write("Введите размер квадратной матрицы: ");
+//    int n = int.Parse(Console.ReadLine());
+//    int[,] mas1 = new int[n, n];
+//    Random rnd = new Random();
+//    for (int i = 0; i < n; i++)
+//    {
+//        for (int j = 0; j < n; j++)
+//        {
+//            mas1[i, j] = rnd.Next(0, 20);
+//            Console.Write($"{mas1[i, j]} ");
+//        }
+//        Console.WriteLine();
+//    }
+//    int m = n * (n - 1) / 2;
+//    int[] mas2 = new int[m];
+//    int p = 0;
+//    for (int i = 0; i < n; i++)
+//    {
+//        for (int j = 0; j < i; j++)
+//        {
+//            mas2[p] = mas1[i, j];
+//            p++;
+//        }
+//        Console.WriteLine();
+//    }
+//    for(int i = 0; i<mas2.Length-1; i++)
+//    {
+//        for (int j = i+1; j < mas2.Length; j++)
+//        {
+//            if (mas2[i] > mas2[j])
+//            {
+//                int temp = mas2[i];
+//                mas2[i] = mas2[j];
+//                mas2[j] = temp;
+//            }
+//        }
+//    }
+//    foreach (int i in mas2) Console.Write($"{i}");
+//    Console.WriteLine();
+//}
+//catch (Exception ex)
+//{
+//    Console.WriteLine(ex.Message);
+//}
