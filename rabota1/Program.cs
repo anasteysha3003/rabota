@@ -485,3 +485,47 @@
 //    }
 //}
 //Console.WriteLine($"{S/mas.GetLength(0):F2}");
+
+//Базовый уровень вариант 30
+//char[,] matrix = new char[5, 7];
+//Random random = new Random();
+//for (int i = 0; i < matrix.GetLength(0); i++)
+//{ 
+//    for (int j = 0; j < matrix.GetLength(1); j++)
+//    {
+//        matrix[i,j] = (char)random.Next(40,70);
+//        Console.Write(matrix[i,j]+"");
+//    }
+//    Console.WriteLine();
+//}
+//int sum = 0;
+//for (int i = 0; i < matrix.GetLength(0); i++)
+//{
+//    for(int j = 0; j<matrix.GetLength(1); j++)
+//    {
+//        if (char.IsDigit(matrix[i,j])) sum += int.Parse(matrix[i,j].ToString())
+//    }
+//}
+//Console.WriteLine("Sum" +sum);
+
+//Средний уровень вариант 30 
+//char[] mas = new char[15];
+//for (int i = 0; i < mas.Length; i++)
+//    mas[i] = char.Parse(Console.ReadLine()!);
+//string word=Console.ReadLine()!;
+//int count = 0;
+//int wordLenght = word.Length;
+//for (int i = 0; i< mas.Length - wordLenght; i++)
+//{
+//    bool match = true;
+//    for (int j = 0; j< wordLenght; j++)
+//    {
+//        if (mas[i+j] != word[j])
+//        {
+//            match = false;
+//            break;
+//        }
+//    }
+//    if (match) count++;
+//}
+//Console.WriteLine($"слово {word} встречается в массиве {count} раз");
