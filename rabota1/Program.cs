@@ -529,3 +529,11 @@
 //    if (match) count++;
 //}
 //Console.WriteLine($"слово {word} встречается в массиве {count} раз");
+
+
+
+//string s = "456-435-2318";
+//string pattern = "[0-9]{3}-[0-9]{3}-[0-9]{4}$";
+//if (Regex.IsMatch(s, pattern, RegexOptions.IgnoreCase)) Console.WriteLine("OK");
+//else Console.WriteLine("NO");
+
