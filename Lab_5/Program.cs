@@ -49,7 +49,7 @@
 //лабораторная работа 5.2
 using System.Text.RegularExpressions;
 
-string pattern1 = @"^[A-Za-z]$'";
+string pattern1 = @"^[A-Za-z]+$'";
 Console.WriteLine("введите стрку");
 string text = Console.ReadLine()!;
 for(int i = 0; i < text.Length; i++)
@@ -57,16 +57,16 @@ for(int i = 0; i < text.Length; i++)
     if (!Regex.IsMatch(text[i].ToString(), pattern1, RegexOptions.IgnoreCase))
     {
         text.Insert(i, "");
-        i++;
+        i+=2;
     }
 }
-string pattern2 = @"^[А-Яа-я]$'";
-for(int i=0; i < text.Length; i++)
-{
-    if (!Regex.IsMatch(text[i].ToString(), pattern2, RegexOptions.IgnoreCase))
-    {
-        char c = text[i];
-        i += c;
-    }
-}
+//string pattern2 = @"^[А-Яа-я]$'";
+//for(int i=0; i < text.Length; i++)
+//{
+//    if (!Regex.IsMatch(text[i].ToString(), pattern2, RegexOptions.IgnoreCase))
+//    {
+//        char c = text[i];
+//        i += c;
+//    }
+//}
 Console.WriteLine(text);
