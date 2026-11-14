@@ -8,7 +8,7 @@ class Program
         Console.Write("Введите количество столбцов n: ");
         int n = int.Parse(Console.ReadLine());
         double[,] A = new double[m, n];
-        Console.WriteLine("Введите элементы матрицы:");
+        Console.WriteLine("Введите элементы матрицы:"); 
         for (int i = 0; i < m; i++)
         {
             for (int j = 0; j < n; j++)
