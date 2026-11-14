@@ -4,5 +4,6 @@
   <Project Path="Lab_3/Lab_3.csproj" Id="333ff425-6c49-4cf3-a6cf-ecabf974b89f" />
   <Project Path="Lab_4/Lab_4.csproj" Id="9af5e6d7-1798-48ed-8bfb-64e4c61e316c" />
   <Project Path="Lab_5/Lab_5.csproj" Id="4e1a80fe-1b14-43cc-94e0-18a5ae832f46" />
+  <Project Path="lab_6_dist/lab_6_dist.csproj" Id="83e93e7c-8e52-49b8-b9a8-35694b1c449a" />
   <Project Path="rabota1/rabota1.csproj" />
 </Solution>
