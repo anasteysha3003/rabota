@@ -536,4 +536,4 @@
 //string pattern = "[0-9]{3}-[0-9]{3}-[0-9]{4}$";
 //if (Regex.IsMatch(s, pattern, RegexOptions.IgnoreCase)) Console.WriteLine("OK");
 //else Console.WriteLine("NO");
-
+Console.WriteLine();
