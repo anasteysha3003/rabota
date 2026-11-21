@@ -1,5 +1,5 @@
-﻿DateTime start = DateTime.Parse(Console.ReadLine());
-Workers[] workers = new Workers[5];
+﻿DateTime end = DateTime.Now;
+Workers[] workers = new Workers[3];
 for (int i = 0; i < workers.Length; i++)
 {
     Console.Write("Введите фио полностью через enter:");
@@ -11,23 +11,23 @@ for (int i = 0; i < workers.Length; i++)
     Console.Write("Введите пол:");
     workers[i].floor = Console.ReadLine()!;
     Console.Write("Введите дату приема на работу:");
-    workers[i].date = Console.ReadLine()!;
-
+    workers[i].date = DateTime.Parse(Console.ReadLine()!);
     Console.WriteLine();
 }
 for (int i = 0;i < workers.Length; i++)
 {
-    if () 
+    TimeSpan days= end - workers[i].date;
+    if (days.Days >= 3650) 
     {
-        
+        Console.WriteLine($"{workers[i].surname} {workers[i].name} {workers[i].patronymic} {workers[i].post} {workers[i].floor} — стаж больше 10 лет!");
     }
 }
-    struct Workers
-    {
-        public string surname;
-        public string name;
-        public string patronymic;
-        public string post;
-        public string floor;
-        public DateTime date;
-    }
+struct Workers
+{
+    public string surname;
+    public string name;
+    public string patronymic;
+    public string post;
+    public string floor;
+    public DateTime date;
+}
