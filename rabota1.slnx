@@ -9,5 +9,6 @@
   <Project Path="lab_6_2/lab_6_2.csproj" Id="f30d8d9e-df46-486e-872e-634698104c81" />
   <Project Path="lab_6_dist/lab_6_dist.csproj" Id="83e93e7c-8e52-49b8-b9a8-35694b1c449a" />
   <Project Path="lab_7/lab_7.csproj" Id="0ca5b531-18d0-410f-b765-c2d7c18439e8" />
+  <Project Path="Lab_9/Lab_9.csproj" Id="a199e729-68e3-475a-9de1-136212c70890" />
   <Project Path="rabota1/rabota1.csproj" />
 </Solution>
