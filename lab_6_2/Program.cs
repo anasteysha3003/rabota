@@ -7,4 +7,4 @@ for (int j = 0; j < 7; j++)
         mas[i,j]=random.NextDouble()*10;
     }
 Console.WriteLine(); 
-Console.WriteLine($"{ClassMy.matrix(mas)}");
+Console.WriteLine($"{ClassMy.matrix(mas)}"); 
