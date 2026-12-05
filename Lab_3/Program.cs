@@ -127,3 +127,28 @@
 //}
 //while (Math.Abs(term) >= eps);
 //Console.WriteLine($"Сумма ряда: {sum}");
+
+//Лабораторная работа 3.4
+double xStart = -Math.PI / 2;
+double xEnd = 2 * Math.PI;
+Console.Write("Введите шаг: ");
+double step = double.Parse(Console.ReadLine());
+double x = xStart;
+while (x <= xEnd + 0.0001)
+{
+    double y = 0;
+    if (x > 4.5)
+    {
+        y = 1 + 3 * x;
+    }
+    else if (x >= 1 && x <= 4.5)
+    {
+        y = Math.Exp(-2 * x);
+    }
+    else
+    {
+        y = Math.Cos(2 * x);
+    }
+    Console.WriteLine($"{x,8:F3};{y,10:F5}");
+    x = x + step;
+}
