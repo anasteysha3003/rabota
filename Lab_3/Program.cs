@@ -107,4 +107,23 @@
 //{
 //    Console.WriteLine(ex.Message);
 //}
-Console.WriteLine();
+
+
+//Лабораторная работа 3.3
+//Console.Write("Введите x: ");
+//double x = double.Parse(Console.ReadLine());
+//Console.Write("Введите точность eps: ");
+//double eps = double.Parse(Console.ReadLine());
+//double sum = 0;
+//double term;
+//int n = 1; 
+//int sign = 1;
+//do
+//{
+//    term = sign * Math.Pow(x, 2 * n + 1) / ((2.0 * n - 1) * (2.0 * n + 1));
+//    sum += term;
+//    sign = -sign;
+//    n++;
+//}
+//while (Math.Abs(term) >= eps);
+//Console.WriteLine($"Сумма ряда: {sum}");
